@@ -48,8 +48,7 @@ Using a dataset from Kaggle; provided by AllState, a US-based insurance company;
 
 More information about the project and the main findings of the code can be found at the post available [here](https://fbhugaloo.medium.com/improving-insurance-claims-process-6c00c6ceef85)
 
-## Installation <a name="installation"></a>
-- To clone the repository use: git clone https://github.com/fardil-b/Insurance-Claims-Severity-Prediction.git
+
 
 - The code should run with no issues using Python versions 3.0 and above. The additional libraries required to execute the code can be installed using `pip` with `pip install -r requirements.txt`
 
